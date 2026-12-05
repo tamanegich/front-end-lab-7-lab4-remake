@@ -1,0 +1,12 @@
+body {
+	background-color: #a4c1f4;
+	color: MidnightBlue;
+	font-family: EB Garamond;
+}
+
+#four { cursor: pointer; }
+
+ul { cursor: pointer; }
+
+
+#controls button { cursor: pointer; }
