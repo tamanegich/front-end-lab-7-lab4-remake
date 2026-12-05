@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/front-end-lab-7-lab4-remake/static/css/main.39f9d52f.css",
+    "main.js": "/front-end-lab-7-lab4-remake/static/js/main.70291b91.js",
+    "static/js/453.d439ebd7.chunk.js": "/front-end-lab-7-lab4-remake/static/js/453.d439ebd7.chunk.js",
+    "index.html": "/front-end-lab-7-lab4-remake/index.html",
+    "main.39f9d52f.css.map": "/front-end-lab-7-lab4-remake/static/css/main.39f9d52f.css.map",
+    "main.70291b91.js.map": "/front-end-lab-7-lab4-remake/static/js/main.70291b91.js.map",
+    "453.d439ebd7.chunk.js.map": "/front-end-lab-7-lab4-remake/static/js/453.d439ebd7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.39f9d52f.css",
+    "static/js/main.70291b91.js"
+  ]
+}
